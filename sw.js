@@ -4,7 +4,7 @@
  * To ship an update, bump CACHE_VERSION.
  */
 const CACHE_PREFIX = 'offline-player-shell-';
-const CACHE_VERSION = 'v2';
+const CACHE_VERSION = 'v4';
 const CACHE = CACHE_PREFIX + CACHE_VERSION;
 
 // Relative URLs resolve against sw.js, so this works from any sub-path (e.g. GitHub Pages).
